@@ -88,35 +88,5 @@
       "Profile optimization"
     ],
     "icon": "🧑‍💻"
-  },
-  {
-    "id": 7,
-    "name": "Interview Prep Bundle",
-    "description": "Prepare for interviews with mock questions and AI feedback.",
-    "price": 29.99,
-    "period": "yearly",
-    "tag": "popular",
-    "tagType": "popular",
-    "features": [
-      "Mock interviews",
-      "AI feedback",
-      "Common Q&A bank"
-    ],
-    "icon": "🎤"
-  },
-  {
-    "id": 8,
-    "name": "Ultimate Career Suite",
-    "description": "All-in-one solution for job seekers with premium tools and guidance.",
-    "price": 99.99,
-    "period": "yearly",
-    "tag": "best seller",
-    "tagType": "best",
-    "features": [
-      "All features included",
-      "Unlimited downloads",
-      "Career coaching"
-    ],
-    "icon": "🌟"
   }
 ]
